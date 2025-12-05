@@ -1,0 +1,163 @@
+// Java sample input for lexical analyzer
+
+// Class definition
+public class SampleProgram {
+    public static void main(String[] args) {
+        // Variable declarations
+        int a = 10;
+        int b = 20;
+        float c = 3.14f;
+        double d = 2.71828;
+        String name = "Afrina";
+        char letter = 'A';
+        boolean flag = true;
+
+        // Data type mismatch example
+        int wrongInt = 5.5;  // Error
+        float wrongFloat = 7; // Valid but test
+        double wrongDouble = 3.14; // Valid
+        inti misspelledKeyword = 0; // Misspelled keyword
+
+        // Identifiers with invalid characters
+        int valid_id = 100;
+        int invalid$id = 200; // Error
+        int anotherInvalidId# = 300; // Error
+
+        // Operators
+        a = b + c; // Valid
+        b = a - 5; // Valid
+        c = a * 2.0; // Valid
+        d = d / 3; // Valid
+
+        // Misplaced relational operators
+        if(a >>> b) { // Error
+            System.out.println("Invalid relational operator");
+        }
+
+        if(c << d) { // Error
+            System.out.println("Invalid relational operator");
+        }
+
+        // Valid relational operators
+        if(a > b) {
+            System.out.println("a is greater than b");
+        }
+
+        if(c <= d) {
+            System.out.println("c is less than or equal to d");
+        }
+
+        // Loops
+        for(int i = 0; i < 10; i++) {
+            System.out.println("Loop i: " + i);
+        }
+
+        while(flag) {
+            System.out.println("Flag is true");
+            flag = false;
+        }
+
+        // Methods
+        int result = addNumbers(5, 10);
+        System.out.println("Result: " + result);
+
+        // Multi-line comment
+        /*
+           This is a multi-line comment.
+           It should be logged by the analyzer.
+        */
+
+        // Arrays
+        int[] numbers = {1,2,3,4,5};
+        String[] names = {"Alice","Bob","Charlie"};
+
+        // Error in array identifier
+        int array$wrong = 10; // Error
+        int validArray_name = 20;
+
+        // Using operators
+        int x = 5;
+        int y = 10;
+        int z = x + y - 2;
+        z = x * y / 2;
+
+        // Conditional statements
+        if(z == 13) {
+            System.out.println("z is 13");
+        } else if(z != 15) {
+            System.out.println("z is not 15");
+        } else {
+            System.out.println("Other case");
+        }
+
+        // More variables
+        double pi = 3.14159;
+        float gravity = 9.8f;
+
+        // Misplaced operator examples
+        boolean test = x <<< y; // Error
+        boolean test2 = x >>>> y; // Error
+
+        // Valid operators
+        boolean check = x >= y;
+        boolean check2 = x <= y;
+
+        // Strings
+        String greeting = "Hello, World!";
+        String name2 = "John";
+
+        // Single line comment
+        // Another comment line
+
+        // Nested loops
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 3; j++) {
+                System.out.println("i: " + i + ", j: " + j);
+            }
+        }
+
+        // Method calls
+        printMessage("Test message");
+
+        // Errors in identifiers
+        int 1number = 5; // Error
+        int number@name = 10; // Error
+
+        // End of main
+    }
+
+    // Method with return
+    public static int addNumbers(int x, int y) {
+        return x + y;
+    }
+
+    // Method without return
+    public static void printMessage(String msg) {
+        System.out.println(msg);
+    }
+
+    // More comments
+    /* Multi-line
+       comment test
+       for analyzer
+    */
+}
+
+// Additional class
+class HelperClass {
+    int helperVar = 100;
+    double helperDouble = 2.5;
+
+    public void helperMethod() {
+        System.out.println("Helper method running");
+
+        int temp = helperVar * 2;
+        if(temp > 50) {
+            System.out.println("Temp > 50");
+        }
+
+        // Error in variable
+        int invalid#Var = 5; // Error
+    }
+}
+

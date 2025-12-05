@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/avimondal/Downloads/CD_project",
+      "program": "/Users/avimondal/Downloads/CD_project/build/Debug/outDebug"
+    }
+  ]
+}
